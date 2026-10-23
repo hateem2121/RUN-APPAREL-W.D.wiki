@@ -41,5 +41,5 @@ So we always check the print on a real phone.
 
 ## 🆘 Need help?
 
-See the [help page](https://github.com/hateem2121/RUN-APPAREL-W.D/blob/main/SUPPORT.md), or email team@wear-run.com.
+See the [help page](https://github.com/hateem2121/RUN-APPAREL-W.D/blob/main/SUPPORT.md), or email info@wear-run.com.
 Found a security problem? Report it [privately](https://github.com/hateem2121/RUN-APPAREL-W.D/security/policy), never in a public issue.
