@@ -2,7 +2,8 @@
 
 > **What is this?** A short tour of the RUN APPAREL 3D viewer.
 > It shows how a garment gets onto a buyer's phone.
-> The full, checked pages live in the code folder. This wiki points you to them.
+> The full, checked pages live in the code folder. This wiki points you to them —
+> the README there is the source of truth.
 
 ![The 3D viewer on a phone, showing the wine skin-suit with colour buttons below it](https://raw.githubusercontent.com/hateem2121/RUN-APPAREL-W.D/main/docs/images/viewer-phone-light.png)
 
@@ -26,7 +27,7 @@ A QR code is a square barcode a phone camera can open.
 | --- | --- |
 | 🧵 On the RUN team | [The picture guide](https://github.com/hateem2121/RUN-APPAREL-W.D/blob/main/docs/guide/README.md) |
 | 🛠️ A developer | [Developing](https://github.com/hateem2121/RUN-APPAREL-W.D/blob/main/docs/DEVELOPING.md) |
-| 🤖 An AI agent | [AGENTS.md](https://github.com/hateem2121/RUN-APPAREL-W.D/blob/main/AGENTS.md) |
+| 🤖 An AI agent | [AGENTS.md](https://github.com/hateem2121/RUN-APPAREL-W.D/blob/main/AGENTS.md) and [CLAUDE.md](https://github.com/hateem2121/RUN-APPAREL-W.D/blob/main/CLAUDE.md) |
 
 ## ⬆️ Uploading a garment, in one picture
 
